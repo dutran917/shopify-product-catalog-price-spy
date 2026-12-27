@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-product-catalog-price-spy",
+  "title": "Bulk Shopify Store Product Catalog, Variant Pricing & Stock Spy",
+  "description": "Extract complete product catalogs, variant prices, discounts, stock availability, SKUs, vendors, and high-res images from 1-500+ Shopify stores in seconds without proxies or headless browsers.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

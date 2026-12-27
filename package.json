@@ -1,0 +1,13 @@
+{
+  "name": "shopify-product-catalog-price-spy",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bulk Shopify Store Product Catalog, Variant Pricing & Stock Spy",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.3.2"
+  }
+}

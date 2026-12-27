@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Extracted Shopify Products & Pricing Dataset",
+  "description": "Normalized Shopify product catalog items including min/max variant prices, compare-at discounts, stock availability, SKUs, and image URLs.",
+  "properties": {
+    "products": {
+      "type": "string",
+      "title": "Shopify Products & Pricing Table",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=products"
+    },
+    "results": {
+      "type": "string",
+      "title": "Full JSON / CSV Product Catalog",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

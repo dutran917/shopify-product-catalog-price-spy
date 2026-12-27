@@ -1,0 +1,29 @@
+{
+  "title": "Bulk Shopify Store Product Catalog & Pricing Spy Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "storeUrls": {
+      "title": "Shopify Store Domains or URLs (1 to 500+ Stores)",
+      "type": "array",
+      "description": "List of Shopify store URLs or domains (e.g. https://allbirds.com, https://gymshark.com) to extract full product & variant pricing catalogs.",
+      "editor": "stringList",
+      "prefill": ["https://www.allbirds.com"]
+    },
+    "maxProductsPerStore": {
+      "title": "Max Products per Store",
+      "type": "integer",
+      "description": "Maximum number of products to extract per Shopify store (paginates 250 products per request).",
+      "default": 250,
+      "minimum": 10,
+      "maximum": 10000
+    },
+    "onlyInStock": {
+      "title": "Only In-Stock Products",
+      "type": "boolean",
+      "description": "When enabled, filters out completely sold-out products.",
+      "default": false
+    }
+  },
+  "required": ["storeUrls"]
+}

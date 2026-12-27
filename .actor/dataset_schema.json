@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "products": {
+      "title": "Shopify Store Products, Pricing & Stock",
+      "transformation": {
+        "fields": [
+          "storeDomain",
+          "title",
+          "vendor",
+          "productType",
+          "minPrice",
+          "compareAtPrice",
+          "discountPercent",
+          "inStock",
+          "variantsCount",
+          "productUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "storeDomain": { "label": "Store", "format": "text" },
+          "title": { "label": "Product Title", "format": "text" },
+          "vendor": { "label": "Brand / Vendor", "format": "text" },
+          "productType": { "label": "Product Type", "format": "text" },
+          "minPrice": { "label": "Price", "format": "number" },
+          "compareAtPrice": { "label": "Compare-At Price", "format": "number" },
+          "discountPercent": { "label": "Discount %", "format": "number" },
+          "inStock": { "label": "In Stock", "format": "boolean" },
+          "variantsCount": { "label": "Variants", "format": "number" },
+          "productUrl": { "label": "Product URL", "format": "link" }
+        }
+      }
+    }
+  }
+}
